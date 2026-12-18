@@ -1,0 +1,435 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — JUYA (جویا) Luxury Maison</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-black': '#111111',
+        'ivory-white': '#F7F4EE',
+        'champagne-gold': '#C5A46D',
+        'on-champagne-gold': '#111111',
+        'accent-deep': '#755A2A',
+        'on-accent-deep': '#FFFFFF',
+        'primary': '#111111',
+        'on-primary': '#F7F4EE',
+        'secondary': '#755A2A',
+        'on-secondary': '#FFFFFF',
+        'surface': '#F7F4EE',
+        'surface-container-low': '#FEFCF9',
+        'surface-container': '#F3F0EA',
+        'surface-container-high': '#E5E2DC',
+        'on-surface': '#111111',
+        'on-surface-variant': '#474743',
+        'outline': '#787772',
+        'outline-variant': '#C9C6C1',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'success': '#2E5A44',
+        'on-success': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '2px',
+        'md': '4px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '48px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Raleway"', 'sans-serif'],
+        'body': ['"Raleway"', 'sans-serif'],
+        'label': ['"Raleway"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.75px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '350ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..600&amp;family=Raleway:wght@400;500;600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    [dir="rtl"] .font-display,
+    [dir="rtl"] .font-headline,
+    [dir="rtl"] .font-title,
+    [dir="rtl"] .font-body,
+    [dir="rtl"] .font-label {
+      font-family: 'Vazirmatn', sans-serif;
+      letter-spacing: 0 !important;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Header Shell -->
+  <header class="sticky top-0 z-40 bg-surface border-b border-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../home/Home.html" class="flex items-center gap-gutter-md group" aria-label="JUYA Home">
+        <div class="w-10 h-10 bg-deep-black text-champagne-gold flex items-center justify-center border border-champagne-gold">
+          <span class="font-display text-title-lg" data-design-text-token="title-lg">J</span>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-title-lg text-on-surface tracking-widest leading-none" data-design-text-token="title-lg" data-i18n="brandName">JUYA</span>
+          <span class="font-label text-label-sm text-accent-deep tracking-widest leading-none mt-1" data-design-text-token="label-sm" data-i18n="brandSub">جویا · MAISON</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-gutter-xl" aria-label="Main navigation">
+        <a href="../home/Home.html" class="font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md" data-i18n="navHome">Home</a>
+        <a href="../shop/Shop.html" class="font-label text-label-md uppercase text-on-surface border-b-2 border-champagne-gold pb-1" data-design-text-token="label-md" data-i18n="navShop">Shop</a>
+        <a href="../product-details/ProductDetails.html" class="font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md" data-i18n="navLookbook">Atelier Piece</a>
+        <a href="../about-juya/AboutJuya.html" class="font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md" data-i18n="navAbout">About JUYA</a>
+        <a href="../contact-us/ContactUs.html" class="font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change" data-design-text-token="label-md" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-md">
+        <div class="flex items-center border border-outline-variant bg-surface-container-low" role="group" aria-label="Language switcher">
+          <button type="button" onclick="setLang(&#39;en&#39;)" id="btn-lang-en" class="px-gutter-sm py-gutter-xs font-label text-label-sm bg-deep-black text-ivory-white transition-colors duration-state-change" data-design-text-token="label-sm">EN</button>
+          <button type="button" onclick="setLang(&#39;fa&#39;)" id="btn-lang-fa" class="px-gutter-sm py-gutter-xs font-label text-label-sm text-on-surface hover:bg-surface-container transition-colors duration-state-change" data-design-text-token="label-sm">فا</button>
+        </div>
+
+        <a href="../shop/Shop.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Search collections" class="inline-flex items-center justify-center w-10 h-10 text-on-surface hover:text-accent-deep transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+        </a>
+
+        <a href="../shopping-cart/ShoppingCart.html" class="inline-flex items-center gap-gutter-xs text-on-surface hover:text-accent-deep transition-colors duration-state-change" aria-label="Shopping Bag">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span class="font-mono text-mono-sm tabular-nums" data-design-text-token="mono-sm">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-[1440px] w-full mx-auto px-gutter-lg lg:px-page-margin py-section-sm">
+    <!-- Page Title & Search -->
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg border-b border-outline-variant pb-gutter-xl mb-gutter-xl">
+      <div>
+        <span class="font-label text-label-md text-accent-deep uppercase" data-design-text-token="label-md" data-i18n="shopEyebrow">Autumn / Winter 2026</span>
+        <h1 class="font-display text-display-md text-on-surface mt-gutter-xs" data-design-text-token="display-md" data-i18n="shopTitle">Ready-to-Wear Collection</h1>
+      </div>
+
+      <!-- Search Input -->
+      <div class="w-full md:w-80">
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+          <span class="sr-only" data-design-text-token="label-md" data-i18n="searchLabel">Search garments</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined absolute left-gutter-md text-on-surface-variant text-title-md pointer-events-none" aria-hidden="true">search</span>
+            <input id="shop-search" type="search" oninput="filterProducts()" placeholder="Search blazer, silk, gown..." class="w-full bg-surface-container-low border border-outline-variant pl-10 pr-gutter-md py-gutter-sm text-body-md text-on-surface placeholder:text-on-surface-variant rounded-none focus:border-primary focus:ring-0">
+          </div>
+        </label>
+      </div>
+    </div>
+
+    <!-- Category & Size Filter Bar -->
+    <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md mb-gutter-xl">
+      <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Category filters">
+        <button type="button" onclick="setCategory(&#39;all&#39;)" data-cat="all" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="cat-chip px-gutter-md py-gutter-sm bg-primary text-on-primary border border-primary rounded-none uppercase transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md" data-i18n="catAll">All</span>
+        </button>
+        <button type="button" onclick="setCategory(&#39;office&#39;)" data-cat="office" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="cat-chip px-gutter-md py-gutter-sm bg-surface-container-low text-on-surface border border-outline-variant rounded-none uppercase hover:border-primary transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md" data-i18n="catOffice">Office Look</span>
+        </button>
+        <button type="button" onclick="setCategory(&#39;casual&#39;)" data-cat="casual" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="cat-chip px-gutter-md py-gutter-sm bg-surface-container-low text-on-surface border border-outline-variant rounded-none uppercase hover:border-primary transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md" data-i18n="catCasual">Casual</span>
+        </button>
+        <button type="button" onclick="setCategory(&#39;formal&#39;)" data-cat="formal" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="cat-chip px-gutter-md py-gutter-sm bg-surface-container-low text-on-surface border border-outline-variant rounded-none uppercase hover:border-primary transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md" data-i18n="catFormal">Formal</span>
+        </button>
+        <button type="button" onclick="setCategory(&#39;traditional&#39;)" data-cat="traditional" data-component-id="chip-filter-unselected" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="cat-chip px-gutter-md py-gutter-sm bg-surface-container-low text-on-surface border border-outline-variant rounded-none uppercase hover:border-primary transition-colors duration-state-change">
+          <span class="font-label text-label-md" data-design-text-token="label-md" data-i18n="catTraditional">Traditional</span>
+        </button>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm" data-i18n="sizeLabel">Size:</span>
+        <span class="font-mono text-mono-sm text-on-surface" data-design-text-token="mono-sm">XS · S · M · L · XL</span>
+        <span class="font-body text-body-sm text-on-surface-variant px-gutter-sm" id="result-count" data-design-text-token="body-sm">8 pieces</span>
+      </div>
+    </div>
+
+    <!-- Product Grid -->
+    <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+      <!-- 1 -->
+      <a href="../product-details/ProductDetails.html" data-category="office" data-name="soraya silk wool trench" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card group flex flex-col bg-surface-container-low border border-outline-variant hover:border-primary transition-colors duration-state-change h-full">
+        <div class="aspect-[3/4] bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLPXSiZZyVGdBRdImBZt63IdRXiBTtTgB2p5Pjy0AJ2L0YCp2ivlCm5dsw5P-1WynTKF747noX0EJS-k81AZ38_UZPSaSTphtO5HHY-doxa3-9r6OVKWyUZnd1Hxw48u8elEO4SHLyfTiRuyqsxCkeGkovrQGVy9KBODITPgGxm5SXvhJWupynXttIqCLVlyoLl5LNFTxnQGQ3TgkQGEDXqTDSerxsxxnqIQKNwqbBldk2576Vhq5rI9dw" alt="Soraya Silk-Wool Trench" class="w-full h-full object-cover">
+        </div>
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md" data-i18n="p1Title">Soraya Silk-Wool Trench</h2>
+            <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">$680</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm" data-i18n="p1Cat">Office Look · XS, S, M, L</p>
+        </div>
+      </a>
+
+      <!-- 2 -->
+      <a href="../product-details/ProductDetails.html" data-category="office" data-name="daria architectural blazer" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card group flex flex-col bg-surface-container-low border border-outline-variant hover:border-primary transition-colors duration-state-change h-full">
+        <div class="aspect-[3/4] bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAiqCgEoIZNCMCWkwaWL5do3kOJ7X-F5XFXpASODszxp6qgb0HfbSmhrmF1SFC9c4YkzFjFX_60fFdf3VjnafCq5XBViwg3zctdimhlw4v-EnoGrfi7RiTfxrg6FZ67gBK7M4v6uYGPeHVRDzTBwdOj-RaPa3LyZUGxWHIZPLDFLLg6v0ZfxZhl_1Ugtib2rjGEk1_vQE-bIOAPNG-ihsgQ6jX-Nf2kkBruvwy_kTEJRCTzKLrT-nCFLEB4" alt="Daria Architectural Blazer" class="w-full h-full object-cover">
+        </div>
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md" data-i18n="p2Title">Daria Architectural Blazer</h2>
+            <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">$540</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm" data-i18n="p2Cat">Office Look · XS, S, M, L</p>
+        </div>
+      </a>
+
+      <!-- 3 -->
+      <a href="../product-details/ProductDetails.html" data-category="formal" data-name="kiana champagne silk gown" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card group flex flex-col bg-surface-container-low border border-outline-variant hover:border-primary transition-colors duration-state-change h-full">
+        <div class="aspect-[3/4] bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBBiG5qlvmuHfqsPfhlR4LcTWbir8rOckZvnFwK_6cv8pZ9DlwJgqn0YT914yaprqUTW0WnGvY3XTVB762dN4oiAOFYI-L2FVfdfVfy7_TaU_mxy5I9IRswMyIc8uEoNCQKCWM---MLNqxxlQ6PXNqobNuIbXECnwlQw-_yjhFzaUS58ElcyU6W_1PXOtWWrreOKPC75TQSejAZWfEAmAIsDcjJ4PXD0ig9oREHtBXzbjllR4LR-4cR" alt="Kiana Champagne Silk Gown" class="w-full h-full object-cover">
+        </div>
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md" data-i18n="p3Title">Kiana Champagne Gown</h2>
+            <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">$890</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm" data-i18n="p3Cat">Formal · S, M, L</p>
+        </div>
+      </a>
+
+      <!-- 4 -->
+      <a href="../product-details/ProductDetails.html" data-category="traditional" data-name="shiraz embroidered kaftan coat" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card group flex flex-col bg-surface-container-low border border-outline-variant hover:border-primary transition-colors duration-state-change h-full">
+        <div class="aspect-[3/4] bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrANYsLdDAgtCxBZ5HBvrNt2n2FSoOcpaat3mnotCfq2pkeslL0rqKuL47HQR1_jFnSx_b87itprWV9ka6abQsap7n0c-YeKRMGLjwG8bUIgt2uQxqAwdOXNeLWdGojj_GBNUMfueh6VZEMM4mavhSnEbNRfw3fTk6lXO3qu7piLJ6M8DINbUSEFcCcYAzRkUVkmPl_dPWiof4SqOIT88U2i_i0_kxCe3Tylc_aRojNvYKy7EtUFecdc" alt="Shiraz Embroidered Kaftan" class="w-full h-full object-cover">
+        </div>
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md" data-i18n="p4Title">Shiraz Silk Kaftan Coat</h2>
+            <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">$760</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm" data-i18n="p4Cat">Traditional · XS, S, M, L</p>
+        </div>
+      </a>
+
+      <!-- 5 -->
+      <a href="../product-details/ProductDetails.html" data-category="casual" data-name="laleh cashmere knit set" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card group flex flex-col bg-surface-container-low border border-outline-variant hover:border-primary transition-colors duration-state-change h-full">
+        <div class="aspect-[3/4] bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRGEFCMF_pH5DwWysMSHF4LevEe9Xej8IJLNTtIlVTCx5nU5JOTpHwfUIFLzUIrfFwYcmxwieTPIQmh0pXp_R5R4ogt74zmK2FQBcVFElViwW7o6LTrsxdV0GGywCgSc3g-xK5XY8GDuP5DyxktYldOuShfoW7tc5xG18mLMJslUX3Q--bH-6qk1E6-4v4R4jZpuZ9WJXpnsvKeXB8omZIZ3HG9geNoUukX99TADphWXkMdw" alt="Laleh Cashmere Knit Set" class="w-full h-full object-cover">
+        </div>
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md" data-i18n="p5Title">Laleh Cashmere Ensemble</h2>
+            <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">$420</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm" data-i18n="p5Cat">Casual · XS, S, M, L, XL</p>
+        </div>
+      </a>
+
+      <!-- 6 -->
+      <a href="../product-details/ProductDetails.html" data-category="formal" data-name="nocturne black evening gown" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card group flex flex-col bg-surface-container-low border border-outline-variant hover:border-primary transition-colors duration-state-change h-full">
+        <div class="aspect-[3/4] bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrDtk4u4Qp7050OJsxENnZdpZibaxZwCtAuWSTnv-EDYPRNux2MRItL59oxyYLbl7oBDLGzH7VH8j1dXk-2Nbb2XhXnlebTS0-086eBWZeybFnhBAfgk0KnPRByKkdmOK_oK2eZoVokDZALkM85z8KKGZYqtis-8hgXFehaIOeH-jctk-LYkprDvT1lYpbEogFWfB-9SPoworKwuW3IE73Xy_KjovCSbzNPvPrvaYPgqZjHX" alt="Nocturne Black Silk Gown" class="w-full h-full object-cover">
+        </div>
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md" data-i18n="p6Title">Nocturne Draped Gown</h2>
+            <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">$940</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm" data-i18n="p6Cat">Formal · S, M, L</p>
+        </div>
+      </a>
+
+      <!-- 7 -->
+      <a href="../product-details/ProductDetails.html" data-category="office" data-name="tehran executive suit" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card group flex flex-col bg-surface-container-low border border-outline-variant hover:border-primary transition-colors duration-state-change h-full">
+        <div class="aspect-[3/4] bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBY-Z7Jbgw_DZub7vhemL8CIQE915DvigRCR9GrcXc4A8fftvm6I7RiMQUsXsI0cQS0yCht9qCGcvlyz7T96IOufyLvZl_MdPRVxN0JmpZIqYe-mCdFx6_f86QOZmcSdmlLcGh3YPPmB862Plyg3oX4anYhNqtxTb_D9HlrU5xHM5sNYOtu9BO2axgfDa71dNqP2JkEamlJfhDmgQM4_aUs36jSfEc0rNy0-9zIJmOqn4YSeGyQ-6GWJw" alt="Tehran Executive Suit" class="w-full h-full object-cover">
+        </div>
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md" data-i18n="p7Title">Executive Wool Trouser Set</h2>
+            <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">$610</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm" data-i18n="p7Cat">Office Look · XS, S, M, L</p>
+        </div>
+      </a>
+
+      <!-- 8 -->
+      <a href="../product-details/ProductDetails.html" data-category="casual" data-name="ivory draped silk blouse" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card group flex flex-col bg-surface-container-low border border-outline-variant hover:border-primary transition-colors duration-state-change h-full">
+        <div class="aspect-[3/4] bg-surface-container overflow-hidden">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLPXSiZZyVGdBRdImBZt63IdRXiBTtTgB2p5Pjy0AJ2L0YCp2ivlCm5dsw5P-1WynTKF747noX0EJS-k81AZ38_UZPSaSTphtO5HHY-doxa3-9r6OVKWyUZnd1Hxw48u8elEO4SHLyfTiRuyqsxCkeGkovrQGVy9KBODITPgGxm5SXvhJWupynXttIqCLVlyoLl5LNFTxnQGQ3TgkQGEDXqTDSerxsxxnqIQKNwqbBldk2576Vhq5rI9dw" alt="Ivory Tailored Overcoat" class="w-full h-full object-cover">
+        </div>
+        <div class="p-gutter-md flex flex-col gap-gutter-xs">
+          <div class="flex items-baseline justify-between gap-gutter-sm">
+            <h2 class="font-title text-title-md text-on-surface" data-design-text-token="title-md" data-i18n="p8Title">Ivory Merino Overcoat</h2>
+            <span class="font-mono text-mono-sm text-on-surface tabular-nums" data-design-text-token="mono-sm">$590</span>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm" data-i18n="p8Cat">Casual · S, M, L, XL</p>
+        </div>
+      </a>
+    </div>
+  </main>
+
+  <!-- Shared Footer Shell -->
+  <footer class="bg-deep-black text-ivory-white border-t border-outline-variant">
+    <div class="max-w-[1440px] mx-auto px-gutter-lg lg:px-page-margin py-section-sm grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-md">
+        <span class="font-display text-title-lg text-champagne-gold tracking-widest" data-design-text-token="title-lg" data-i18n="footerBrand">JUYA · جویا</span>
+        <p class="font-body text-body-sm text-ivory-white/80 text-pretty" data-design-text-token="body-sm" data-i18n="footerTagline">Modern luxury women&#39;s fashion uniting Persian architectural heritage with international tailoring.</p>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm text-champagne-gold uppercase" data-design-text-token="label-sm" data-i18n="footerCol1">Collections</span>
+        <a href="../shop/Shop.html" class="font-body text-body-sm text-ivory-white/80 hover:text-champagne-gold" data-design-text-token="body-sm" data-i18n="catOffice">Office Look</a>
+        <a href="../shop/Shop.html" class="font-body text-body-sm text-ivory-white/80 hover:text-champagne-gold" data-design-text-token="body-sm" data-i18n="catCasual">Casual</a>
+        <a href="../shop/Shop.html" class="font-body text-body-sm text-ivory-white/80 hover:text-champagne-gold" data-design-text-token="body-sm" data-i18n="catFormal">Formal</a>
+        <a href="../shop/Shop.html" class="font-body text-body-sm text-ivory-white/80 hover:text-champagne-gold" data-design-text-token="body-sm" data-i18n="catTraditional">Traditional</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm text-champagne-gold uppercase" data-design-text-token="label-sm" data-i18n="footerCol2">Maison</span>
+        <a href="../about-juya/AboutJuya.html" class="font-body text-body-sm text-ivory-white/80 hover:text-champagne-gold" data-design-text-token="body-sm" data-i18n="navAbout">About JUYA</a>
+        <a href="../contact-us/ContactUs.html" class="font-body text-body-sm text-ivory-white/80 hover:text-champagne-gold" data-design-text-token="body-sm" data-i18n="navContact">Contact</a>
+        <a href="../shopping-cart/ShoppingCart.html" class="font-body text-body-sm text-ivory-white/80 hover:text-champagne-gold" data-design-text-token="body-sm" data-i18n="navCart">Shopping Bag</a>
+      </div>
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm text-champagne-gold uppercase" data-design-text-token="label-sm" data-i18n="footerCol3">Atelier &amp; Social</span>
+        <p class="font-body text-body-sm text-ivory-white/80" data-design-text-token="body-sm" data-i18n="footerAddress">Fereshteh Ave, No. 42, Tehran</p>
+        <p class="font-mono text-mono-sm text-ivory-white/80" data-design-text-token="mono-sm">atelier@juyamaison.com</p>
+        <p class="font-body text-body-sm text-ivory-white/80" data-design-text-token="body-sm">Instagram · Telegram · WhatsApp</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    let activeCat = 'all';
+    function setCategory(cat) {
+      activeCat = cat;
+      document.querySelectorAll('.cat-chip').forEach(btn => {
+        const isSelected = btn.getAttribute('data-cat') === cat;
+        btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+        btn.className = isSelected
+          ? 'cat-chip px-gutter-md py-gutter-sm bg-primary text-on-primary border border-primary rounded-none uppercase transition-colors duration-state-change'
+          : 'cat-chip px-gutter-md py-gutter-sm bg-surface-container-low text-on-surface border border-outline-variant rounded-none uppercase hover:border-primary transition-colors duration-state-change';
+      });
+      filterProducts();
+    }
+
+    function filterProducts() {
+      const q = (document.getElementById('shop-search').value || '').toLowerCase();
+      let visible = 0;
+      document.querySelectorAll('.product-card').forEach(card => {
+        const matchesCat = activeCat === 'all' || card.getAttribute('data-category') === activeCat;
+        const matchesText = !q || card.getAttribute('data-name').includes(q) || card.textContent.toLowerCase().includes(q);
+        const show = matchesCat && matchesText;
+        card.hidden = !show;
+        if (show) visible++;
+      });
+      document.getElementById('result-count').textContent = visible + (document.documentElement.lang === 'fa' ? ' اثر' : ' pieces');
+    }
+
+    const dict = {
+      en: {
+        brandName: "JUYA", brandSub: "جویا · MAISON",
+        navHome: "Home", navShop: "Shop", navLookbook: "Atelier Piece", navAbout: "About JUYA", navContact: "Contact", navCart: "Shopping Bag",
+        shopEyebrow: "Autumn / Winter 2026", shopTitle: "Ready-to-Wear Collection", sizeLabel: "Size:",
+        catAll: "All", catOffice: "Office Look", catCasual: "Casual", catFormal: "Formal", catTraditional: "Traditional",
+        p1Title: "Soraya Silk-Wool Trench", p1Cat: "Office Look · XS, S, M, L",
+        p2Title: "Daria Architectural Blazer", p2Cat: "Office Look · XS, S, M, L",
+        p3Title: "Kiana Champagne Gown", p3Cat: "Formal · S, M, L",
+        p4Title: "Shiraz Silk Kaftan Coat", p4Cat: "Traditional · XS, S, M, L",
+        p5Title: "Laleh Cashmere Ensemble", p5Cat: "Casual · XS, S, M, L, XL",
+        p6Title: "Nocturne Draped Gown", p6Cat: "Formal · S, M, L",
+        p7Title: "Executive Wool Trouser Set", p7Cat: "Office Look · XS, S, M, L",
+        p8Title: "Ivory Merino Overcoat", p8Cat: "Casual · S, M, L, XL",
+        footerBrand: "JUYA · جویا", footerTagline: "Modern luxury women's fashion uniting Persian architectural heritage with international tailoring.",
+        footerCol1: "Collections", footerCol2: "Maison", footerCol3: "Atelier & Social", footerAddress: "Fereshteh Ave, No. 42, Tehran"
+      },
+      fa: {
+        brandName: "جویا", brandSub: "JUYA · مزون",
+        navHome: "خانه", navShop: "فروشگاه", navLookbook: "جزئیات محصول", navAbout: "درباره جویا", navContact: "تماس با ما", navCart: "سبد خرید",
+        shopEyebrow: "پاییز و زمستان ۱۴۰۵", shopTitle: "مجموعه پوشاک آماده", sizeLabel: "سایز:",
+        catAll: "همه", catOffice: "استایل اداری", catCasual: "کژوال", catFormal: "مجلسی", catTraditional: "سنتی",
+        p1Title: "ترنچ‌کت ابریشم و پشم ثریا", p1Cat: "استایل اداری · XS, S, M, L",
+        p2Title: "کت ساختاریافته دریا", p2Cat: "استایل اداری · XS, S, M, L",
+        p3Title: "پیراهن شب ابریشم کیانا", p3Cat: "مجلسی · S, M, L",
+        p4Title: "کفتان ابریشمی شیراز", p4Cat: "سنتی · XS, S, M, L",
+        p5Title: "ست کشمیر لاله", p5Cat: "کژوال · XS, S, M, L, XL",
+        p6Title: "پیراهن شب مشکی نوکتورن", p6Cat: "مجلسی · S, M, L",
+        p7Title: "ست کت و شلوار پشمی", p7Cat: "استایل اداری · XS, S, M, L",
+        p8Title: "پالتوی مرینوس عاجی", p8Cat: "کژوال · S, M, L, XL",
+        footerBrand: "جویا · JUYA", footerTagline: "برند لوکس پوشاک بانوان؛ پیوند اصالت معماری ایرانی با خیاطی مدرن بین‌المللی.",
+        footerCol1: "کالکشن‌ها", footerCol2: "مزون جویا", footerCol3: "آتلیه و شبکه‌های اجتماعی", footerAddress: "تهران، خیابان فرشته، پلاک ۴۲"
+      }
+    };
+
+    function setLang(lang) {
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.getAttribute('data-i18n');
+        if (dict[lang][key]) el.textContent = dict[lang][key];
+      });
+      const btnEn = document.getElementById('btn-lang-en');
+      const btnFa = document.getElementById('btn-lang-fa');
+      if (lang === 'fa') {
+        btnFa.className = 'px-gutter-sm py-gutter-xs font-label text-label-sm bg-deep-black text-ivory-white transition-colors duration-state-change';
+        btnEn.className = 'px-gutter-sm py-gutter-xs font-label text-label-sm text-on-surface hover:bg-surface-container transition-colors duration-state-change';
+      } else {
+        btnEn.className = 'px-gutter-sm py-gutter-xs font-label text-label-sm bg-deep-black text-ivory-white transition-colors duration-state-change';
+        btnFa.className = 'px-gutter-sm py-gutter-xs font-label text-label-sm text-on-surface hover:bg-surface-container transition-colors duration-state-change';
+      }
+      filterProducts();
+    }
+  </script>
+
+
+</body></html>
